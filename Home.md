@@ -34,16 +34,21 @@ It is the main part of the machine which is used to pick the objects from the ma
 ![](https://github.com/pramodkamble07/gaming-machine/blob/master/maxresdefault.jpg)
  ## 2) PIN BALL GAME 
  Pinball is a type of arcade game, in which points are scored by a player manipulating one or more metallic balls on a play field inside a glass-covered cabinet called a pinball machine. ... A drain is situated at the bottom of the play field, partially protected by player-controlled paddles called flippers.
+
 link address :-https://en.wikipedia.org/wiki/Pinball
+
 components :-
 Plunger. This spring-loaded rod is used to introduce the ball into the playfield. ...
+
 The Playfield. You cannot play your pinball machine without the playfield. ...
+
 Tilt Sensors. Skilled players manipulate the game by nudging the machine in order to direct the ball towards a certain path. ...
 Flippers
 Bumpers
 Holes.
 
  
+![](https://github.com/pramodkamble07/gaming-machine/blob/master/Screenshot%20(3).png)
 ## 3)It is a Gesture controlling car 
 and the video link is
 address:- https://youtu.be/rejZmqRrKMc
