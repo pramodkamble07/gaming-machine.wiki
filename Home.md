@@ -26,7 +26,9 @@ link addres:- https://en.wikipedia.org/wiki/Claw_crane
 
 COMPONENTS USED:-
    A claw crane consists of many parts, but the basic components are a printed circuit board (PCB), power supply, currency detector, credit/timer display, joystick, wiring harness, bridge assembly, and claw. The claw has two or more fingers, although most claws have three.
- CLAW
+
+![](https://github.com/pramodkamble07/gaming-machine/blob/master/machine-claw-3d-illustration-isolated-260nw-214726354.jpg)
+##  CLAW
 It is the main part of the machine which is used to pick the objects from the machine and dispense it out to the user
 
 
