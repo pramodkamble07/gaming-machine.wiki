@@ -31,7 +31,7 @@ COMPONENTS USED:-
 ##  CLAW
 It is the main part of the machine which is used to pick the objects from the machine and dispense it out to the user
 
-
+![](https://github.com/pramodkamble07/gaming-machine/blob/master/maxresdefault.jpg)
  ## 2) PIN BALL GAME 
  Pinball is a type of arcade game, in which points are scored by a player manipulating one or more metallic balls on a play field inside a glass-covered cabinet called a pinball machine. ... A drain is situated at the bottom of the play field, partially protected by player-controlled paddles called flippers.
 link address :-https://en.wikipedia.org/wiki/Pinball
